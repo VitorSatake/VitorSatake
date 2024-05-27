@@ -1,7 +1,7 @@
 ### Olá ! Eu sou o Vitor Satake ! 🚀🚀🚀
 
 
-- 🔭 Atualmente estou estagiando como DevOps.
+- 🔭 Atualmente atuo como Engenheiro DevOps Jr.
 - 🌱 Com foco em ferramentas e metodologia DevOps, AWS e linguagem de programação Python.
 - 📫 Contate-me no email: vitorsatake.devops@gmail.com
 
