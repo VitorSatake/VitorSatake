@@ -32,7 +32,7 @@ DevOps Engineer with **~3 years of experience** in large enterprise environments
 |---|---|---|
 | ⚡ Deployment time (20 services) | 40 min | **10 min** (-75%) |
 | 🏗️ Environment provisioning with Terraform modules | 2 days | **30 min** |
-| 💸 Annual cloud savings through FinOps | **~US$ 73K/year**
+| 💸 Annual cloud savings through FinOps | - | **~US$ 73K/year** |
 
 ## 🛠️ Tech Stack
 
