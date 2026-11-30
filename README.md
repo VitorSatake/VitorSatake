@@ -67,10 +67,11 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vitorsatake&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,prs&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorsatake&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vitorsatake&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,prs&include_all_commits=true&card_width=495" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=vitorsatake&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorsatake&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=495" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=vitorsatake&theme=tokyonight&hide_border=true&card_width=495" />
 </div>
 
 ---
