@@ -46,6 +46,8 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
 
 <p>
   <img src="https://skillicons.dev/icons?i=kubernetes,docker&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" />
 </p>
 
 **CI/CD & Automação**
@@ -53,14 +55,13 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
 <p>
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 **Sistemas & Linguagens**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,powershell&theme=dark" />
 </p>
 
 ## 📊 Estatísticas
