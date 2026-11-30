@@ -1,40 +1,40 @@
 <div align="center">
 
-# Olá, eu sou o Vitor Satake 👋
+# Hi, I'm Vitor Satake 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=DevOps+Engineer+%E2%98%81%EF%B8%8F;Kubernetes+%7C+Terraform+%7C+Azure;CI%2FCD%2C+IaC+%26+FinOps;Automatizando+tudo+que+se+repete+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=DevOps+Engineer+%E2%98%81%EF%B8%8F;Kubernetes+%7C+Terraform+%7C+Azure;CI%2FCD%2C+IaC+%26+FinOps;Automating+everything+that+repeats+%F0%9F%A4%96" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="mailto:vitorsatake.devops@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/vitorsatake"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Aberto_a_vagas_remotas-2EA043?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to_remote_roles-2EA043?style=for-the-badge&logo=rocket&logoColor=white" />
 </p>
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mim
+## 🧑‍💻 About me
 
-Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de grande porte, incluindo atuação para a **Zurich Insurance Group** via consultoria. Trabalho com infraestrutura como código, orquestração de containers, pipelines de CI/CD e otimização de custos em nuvem.
+DevOps Engineer with **~3 years of experience** in large enterprise environments, including work for **Zurich Insurance Group** through a consultancy. I work with infrastructure as code, container orchestration, CI/CD pipelines and cloud cost optimization.
 
-- ☁️ Foco em **Azure**, **Kubernetes** e **Terraform**, com experiência também em **AWS**
-- 🔄 Pipelines de CI/CD no **Azure DevOps**, com práticas de **DevSecOps**
-- 💰 Cultura **FinOps**: custo de nuvem também é métrica de engenharia
-- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
-- 🌎 Português (nativo) · Inglês (intermediário) · Espanhol (básico)
+- ☁️ Focused on **Azure**, **Kubernetes** and **Terraform**, with experience in **AWS** as well
+- 🔄 CI/CD pipelines on **Azure DevOps**, applying **DevSecOps** practices
+- 💰 **FinOps** mindset: cloud cost is an engineering metric too
+- 🎓 Technologist degree in Systems Analysis and Development
+- 🌎 Portuguese (native) · English (intermediate) · Spanish (basic)
 
-## 📈 Resultados que entreguei
+## 📈 Impact
 
-| Iniciativa | Antes | Depois |
+| Initiative | Before | After |
 |---|---|---|
-| ⚡ Tempo de deploy (20 serviços) | 40 min | **10 min** (-75%) |
-| 🏗️ Provisionamento de ambientes com módulos Terraform | 2 dias | **30 min** |
-| 💸 Economia anual em nuvem com FinOps | — | **~US$ 73 mil/ano** |
+| ⚡ Deployment time (20 services) | 40 min | **10 min** (-75%) |
+| 🏗️ Environment provisioning with Terraform modules | 2 days | **30 min** |
+| 💸 Annual cloud savings through FinOps | — | **~US$ 73K/year** |
 
-## 🛠️ Stack
+## 🛠️ Tech Stack
 
 **Cloud & IaC**
 
@@ -42,7 +42,7 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
   <img src="https://skillicons.dev/icons?i=azure,aws,terraform&theme=dark" />
 </p>
 
-**Containers & Orquestração**
+**Containers & Orchestration**
 
 <p>
   <img src="https://skillicons.dev/icons?i=kubernetes,docker&theme=dark" />
@@ -50,7 +50,7 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
   <img src="https://img.shields.io/badge/Rancher-0075A8?style=for-the-badge&logo=rancher&logoColor=white" />
 </p>
 
-**CI/CD & Automação**
+**CI/CD & Automation**
 
 <p>
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
@@ -58,13 +58,13 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-**Sistemas & Linguagens**
+**Systems & Scripting**
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,bash,powershell&theme=dark" />
 </p>
 
-## 📊 Estatísticas
+## 📊 GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vitorsatake&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,prs&include_all_commits=true&card_width=495" />
@@ -77,5 +77,5 @@ Engenheiro DevOps com **~3 anos de experiência** em ambientes corporativos de g
 ---
 
 <div align="center">
-  <sub>💬 Bora conversar sobre cloud, automação e infraestrutura? Me chama!</sub>
+  <sub>💬 Want to talk about cloud, automation and infrastructure? Feel free to reach out!</sub>
 </div>
